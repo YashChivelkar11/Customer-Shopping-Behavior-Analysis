@@ -19,7 +19,7 @@ This project analyzes customer shopping behavior, purchasing patterns, product r
 
 ## 📊 Power BI Dashboard Preview
 
-![Customer Shopping Behavior Dashboard](Dashboard/Customer_Shopping_Dashboard.png)
+![Customer Shopping Behavior Dashboard](./Dashboard/Customer_Shopping_Dashboard.png)
 
 ## 📈 Key Performance Indicators
 
